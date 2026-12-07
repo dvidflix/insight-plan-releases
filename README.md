@@ -28,7 +28,7 @@ Insight Plan can export and import its settings as small text files (`.json`): s
 - `insight-plan-<kind>.example.json`: a complete example that uses every field.
 
 **How to use it**
-1. Download `InsightPlan-file-formats-<version>.zip` from the **same release as the app you have** (the version is in the app's Help menu), and unzip it.
+1. Download `InsightPlan-file-formats-<version>.zip` from the **same release as the app you have** (the version is shown at the bottom of the app's Home page), and unzip it.
 2. Pick the kind of file you want, for example *Appearance Profiles*: `appearance.md`, `insight-plan-appearance.schema.json` and `insight-plan-appearance.example.json`.
 3. Give those three files to your AI assistant and say what you want in plain words, for example: *"Write an insight-plan-appearance file with a profile for concrete that turns cyan while it is built and grey when done. Check it against the schema. Return only the JSON."*
 4. Save the answer as a `.json` file.
